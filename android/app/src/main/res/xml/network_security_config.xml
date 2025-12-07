@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ep-falling-haze-a1gi7c0u-pooler.ap-southeast-1.aws.neon.tech</domain>
+        <domain includeSubdomains="true">aws.neon.tech</domain>
+        <domain includeSubdomains="true">neon.tech</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>

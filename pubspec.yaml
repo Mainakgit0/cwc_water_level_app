@@ -1,0 +1,68 @@
+name: cwc_water_level_app
+description: Central Water Commission - Water Level Recording App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI Components
+  cupertino_icons: ^1.0.2
+  
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # Location Services
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+  
+  # Camera & Image Processing
+  camera: ^0.10.6
+  image_picker: ^1.0.4
+  path_provider: ^2.1.1
+  
+  # QR Code Scanning
+  mobile_scanner: ^5.0.1
+  
+  # OCR (Optical Character Recognition)
+  google_mlkit_text_recognition: ^0.15.0
+  
+  # HTTP & Connectivity
+  http: ^1.1.0
+  connectivity_plus: ^7.0.0
+  
+  
+  # JSON Serialization
+  json_annotation: ^4.8.1
+  
+  # Background Services
+  workmanager: ^0.9.0
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.1.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+  
